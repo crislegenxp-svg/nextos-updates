@@ -7,7 +7,7 @@ Signed packages that NextOS installs by itself. You do not need to download anyt
   and contain their own source text. `serpantinum` is a modified build of
   [Serpantinum](https://github.com/ilyamiro/serpantinum) (AGPL-3.0-or-later); its complete source, with the changes of
   NextOS as a patch, is the `.src.rpm` in the same release.
-`niri` (GPL-3.0-or-later) and `quickshell` (LGPL-3.0) are modified builds too: their source packages are in the release
-with the same number in [nextos](https://github.com/crislegenxp-svg/nextos/releases).
+`nextos-kernel` is the Linux kernel of Ubuntu 26.04 LTS (GPL-2.0), its binaries unmodified. `niri` (GPL-3.0-or-later) and `quickshell` (LGPL-3.0) are modified builds. The source of these three is in the release
+with the same number, or the one before it, in [nextos](https://github.com/crislegenxp-svg/nextos/releases).
 
 NextOS is made by Criscode, Cris01 (CrislegenX) and VirtualVentures. It is not affiliated with Fedora or Ubuntu.
